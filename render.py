@@ -188,11 +188,17 @@ def render(cfg, wx, now):
     d.text((240, 104), deg(cur["temperature_2m"]), font=font(104, True), fill=BLACK)
     d.text((244, 228), desc, font=font(26, True), fill=BLACK)
     rain_today = daily["precipitation_probability_max"][0]
-    d.text((244, 262), f"High {deg(daily['temperature_2m_max'][0])}   Low {deg(daily['temperature_2m_min'][0])}"
-           f"   Rain {rain_today or 0}%", font=font(20), fill=DARK)
     sunset = daily["sunset"][0][-5:]
-    d.text((244, 290), f"Feels {deg(cur['apparent_temperature'])}   Wind {round(cur['wind_speed_10m'])} km/h"
-           f"   Sunset {sunset}", font=font(20), fill=DARK)
+    details = [
+        f"High {deg(daily['temperature_2m_max'][0])}   Low {deg(daily['temperature_2m_min'][0])}"
+        f"   Rain {rain_today or 0}%",
+        f"Feels {deg(cur['apparent_temperature'])}   Wind {round(cur['wind_speed_10m'])} km/h   Sunset {sunset}",
+    ]
+    size = 20
+    while size > 14 and max(d.textlength(s, font=font(size)) for s in details) > W - MARGIN - 244:
+        size -= 1
+    for n, s in enumerate(details):
+        d.text((244, 262 + n * 28), s, font=font(size), fill=DARK)
     d.line([MARGIN, 330, W - MARGIN, 330], fill=MID, width=1)
 
     # Hourly: next 6 slots, every 2 hours
