@@ -1,0 +1,4 @@
+# To-do list shown on the Kindle (this file is PUBLIC).
+# One item per line. Lines starting with # are ignored.
+# Start a line with "x " to mark it done and hide it.
+# While no items are listed, the Kindle shows a quote of the day instead.

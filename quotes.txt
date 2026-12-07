@@ -1,0 +1,26 @@
+# One quote per line: text | author. Lines starting with # are ignored.
+We suffer more often in imagination than in reality. | Seneca
+It is not that we have a short time to live, but that we waste a lot of it. | Seneca
+Begin at once to live. | Seneca
+The impediment to action advances action. What stands in the way becomes the way. | Marcus Aurelius
+Waste no more time arguing about what a good man should be. Be one. | Marcus Aurelius
+Our life is what our thoughts make it. | Marcus Aurelius
+First say to yourself what you would be; and then do what you have to do. | Epictetus
+Wealth consists not in having great possessions, but in having few wants. | Epictetus
+Well begun is half done. | Aristotle
+The journey of a thousand miles begins with one step. | Lao Tzu
+No man ever steps in the same river twice. | Heraclitus
+He who has a why to live can bear almost any how. | Friedrich Nietzsche
+Energy and persistence conquer all things. | Benjamin Franklin
+Well done is better than well said. | Benjamin Franklin
+Lost time is never found again. | Benjamin Franklin
+Nothing is particularly hard if you divide it into small jobs. | Henry Ford
+Do what you can, with what you have, where you are. | Theodore Roosevelt
+Fortune favours the bold. | Virgil
+Rome was not built in a day. | Proverb
+Gut Ding will Weile haben. | Sprichwort
+Übung macht den Meister. | Sprichwort
+Aller Anfang ist schwer. | Sprichwort
+Wer rastet, der rostet. | Sprichwort
+Morgenstund hat Gold im Mund. | Sprichwort
+Ende gut, alles gut. | Sprichwort
