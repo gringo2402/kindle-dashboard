@@ -1,26 +1,407 @@
 # One quote per line: text | author. Lines starting with # are ignored.
+# Public-domain authors and traditional proverbs only. A new quote is shown every 30 minutes.
+
+# --- Stoics ---
 We suffer more often in imagination than in reality. | Seneca
 It is not that we have a short time to live, but that we waste a lot of it. | Seneca
 Begin at once to live. | Seneca
+While we are postponing, life speeds by. | Seneca
+Difficulties strengthen the mind, as labour does the body. | Seneca
+He who is everywhere is nowhere. | Seneca
+No man was ever wise by chance. | Seneca
+As long as you live, keep learning how to live. | Seneca
+Associate with people who are likely to improve you. | Seneca
+If a man knows not to which port he sails, no wind is favourable. | Seneca
+Wherever there is a human being, there is an opportunity for a kindness. | Seneca
+Most powerful is he who has himself in his own power. | Seneca
+Time heals what reason cannot. | Seneca
+The greatest remedy for anger is delay. | Seneca
+Life is long if you know how to use it. | Seneca
+It is not the man who has too little, but the man who craves more, that is poor. | Seneca
+True happiness is to enjoy the present, without anxious dependence upon the future. | Seneca
 The impediment to action advances action. What stands in the way becomes the way. | Marcus Aurelius
 Waste no more time arguing about what a good man should be. Be one. | Marcus Aurelius
 Our life is what our thoughts make it. | Marcus Aurelius
+Very little is needed to make a happy life; it is all within yourself, in your way of thinking. | Marcus Aurelius
+Do every act of your life as though it were the very last act of your life. | Marcus Aurelius
+If it is not right, do not do it; if it is not true, do not say it. | Marcus Aurelius
+Loss is nothing else but change, and change is Nature's delight. | Marcus Aurelius
+Look within. Within is the fountain of good, and it will ever bubble up, if you will ever dig. | Marcus Aurelius
+Confine yourself to the present. | Marcus Aurelius
+The best revenge is to be unlike him who performed the injury. | Marcus Aurelius
+Accept the things to which fate binds you. | Marcus Aurelius
+The soul becomes dyed with the colour of its thoughts. | Marcus Aurelius
+Never esteem anything as of advantage to you that will make you break your word. | Marcus Aurelius
 First say to yourself what you would be; and then do what you have to do. | Epictetus
 Wealth consists not in having great possessions, but in having few wants. | Epictetus
+Men are disturbed not by things, but by the views which they take of them. | Epictetus
+No great thing is created suddenly. | Epictetus
+Only the educated are free. | Epictetus
+Make the best use of what is in your power, and take the rest as it happens. | Epictetus
+If you wish to be a writer, write. | Epictetus
+He is a wise man who does not grieve for the things which he has not, but rejoices for those which he has. | Epictetus
+We have two ears and one mouth, so we should listen more than we say. | Zeno of Citium
+
+# --- Greek and Roman classics ---
 Well begun is half done. | Aristotle
-The journey of a thousand miles begins with one step. | Lao Tzu
+The roots of education are bitter, but the fruit is sweet. | Aristotle
+Pleasure in the job puts perfection in the work. | Aristotle
+One swallow does not make a summer. | Aristotle
+Hope is a waking dream. | Aristotle
+Friendship is a single soul dwelling in two bodies. | Aristotle
+Happiness depends upon ourselves. | Aristotle
+The unexamined life is not worth living. | Socrates
+The only true wisdom is in knowing you know nothing. | Socrates
+The beginning is the most important part of the work. | Plato
+Courage is knowing what not to fear. | Plato
+Knowledge is the food of the soul. | Plato
 No man ever steps in the same river twice. | Heraclitus
-He who has a why to live can bear almost any how. | Friedrich Nietzsche
+The only constant in life is change. | Heraclitus
+Character is destiny. | Heraclitus
+A room without books is like a body without a soul. | Cicero
+Gratitude is not only the greatest of virtues, but the parent of all others. | Cicero
+While there's life, there's hope. | Cicero
+If you have a garden and a library, you have everything you need. | Cicero
+Practice is the best of all instructors. | Publilius Syrus
+Anyone can hold the helm when the sea is calm. | Publilius Syrus
+Never promise more than you can perform. | Publilius Syrus
+Seize the day, put no trust in tomorrow. | Horace
+He who has begun has half done. Dare to be wise; begin! | Horace
+Adversity has the effect of eliciting talents which in prosperous circumstances would have lain dormant. | Horace
+Dripping water hollows out stone, not through force but through persistence. | Ovid
+Be patient and tough; some day this pain will be useful to you. | Ovid
+Fortune favours the bold. | Virgil
+They can because they think they can. | Virgil
+Love conquers all. | Virgil
+Without labour nothing prospers. | Sophocles
+Leave no stone unturned. | Euripides
+Slow and steady wins the race. | Aesop
+No act of kindness, no matter how small, is ever wasted. | Aesop
+United we stand, divided we fall. | Aesop
+Appearances are often deceiving. | Aesop
+Little by little does the trick. | Aesop
+
+# --- Eastern classics ---
+The journey of a thousand miles begins with one step. | Lao Tzu
+Nature does not hurry, yet everything is accomplished. | Lao Tzu
+Knowing others is intelligence; knowing yourself is true wisdom. | Lao Tzu
+He who knows that enough is enough will always have enough. | Lao Tzu
+A good traveller has no fixed plans and is not intent upon arriving. | Lao Tzu
+Great acts are made up of small deeds. | Lao Tzu
+Mastering others is strength. Mastering yourself is true power. | Lao Tzu
+It does not matter how slowly you go as long as you do not stop. | Confucius
+Real knowledge is to know the extent of one's ignorance. | Confucius
+Everything has beauty, but not everyone sees it. | Confucius
+When anger rises, think of the consequences. | Confucius
+The man who moves a mountain begins by carrying away small stones. | Confucius
+Wherever you go, go with all your heart. | Confucius
+To see what is right and not do it is want of courage. | Confucius
+Study the past if you would define the future. | Confucius
+Learning without thought is labour lost; thought without learning is perilous. | Confucius
+In the midst of chaos, there is also opportunity. | Sun Tzu
+You can't cross the sea merely by standing and staring at the water. | Rabindranath Tagore
+Let your life lightly dance on the edges of Time like dew on the tip of a leaf. | Rabindranath Tagore
+Yesterday is but today's memory, and tomorrow is today's dream. | Kahlil Gibran
+Live as if you were to die tomorrow. Learn as if you were to live forever. | Mahatma Gandhi
+Strength does not come from physical capacity. It comes from an indomitable will. | Mahatma Gandhi
+The best way to find yourself is to lose yourself in the service of others. | Mahatma Gandhi
+
+# --- Shakespeare ---
+To thine own self be true. | William Shakespeare
+We know what we are, but know not what we may be. | William Shakespeare
+The robbed that smiles steals something from the thief. | William Shakespeare
+Our doubts are traitors, and make us lose the good we oft might win by fearing to attempt. | William Shakespeare
+There is nothing either good or bad, but thinking makes it so. | William Shakespeare
+Better three hours too soon than a minute too late. | William Shakespeare
+Love all, trust a few, do wrong to none. | William Shakespeare
+What's done cannot be undone. | William Shakespeare
+Brevity is the soul of wit. | William Shakespeare
+Some are born great, some achieve greatness, and some have greatness thrust upon them. | William Shakespeare
+The fault, dear Brutus, is not in our stars, but in ourselves. | William Shakespeare
+How far that little candle throws his beams! So shines a good deed in a weary world. | William Shakespeare
+Strong reasons make strong actions. | William Shakespeare
+Wisely and slow; they stumble that run fast. | William Shakespeare
+All the world's a stage. | William Shakespeare
+
+# --- Writers and thinkers ---
 Energy and persistence conquer all things. | Benjamin Franklin
 Well done is better than well said. | Benjamin Franklin
 Lost time is never found again. | Benjamin Franklin
+An investment in knowledge pays the best interest. | Benjamin Franklin
+Early to bed and early to rise, makes a man healthy, wealthy and wise. | Benjamin Franklin
+Either write something worth reading or do something worth writing. | Benjamin Franklin
+Never leave that till tomorrow which you can do today. | Benjamin Franklin
+Diligence is the mother of good luck. | Benjamin Franklin
+Little strokes fell great oaks. | Benjamin Franklin
+Beware of little expenses; a small leak will sink a great ship. | Benjamin Franklin
+Do you love life? Then do not squander time, for that's the stuff life is made of. | Benjamin Franklin
+Haste makes waste. | Benjamin Franklin
+The only way to have a friend is to be one. | Ralph Waldo Emerson
+Nothing great was ever achieved without enthusiasm. | Ralph Waldo Emerson
+Write it on your heart that every day is the best day in the year. | Ralph Waldo Emerson
+Adopt the pace of nature: her secret is patience. | Ralph Waldo Emerson
+The years teach much which the days never know. | Ralph Waldo Emerson
+Finish every day and be done with it. | Ralph Waldo Emerson
+Every artist was first an amateur. | Ralph Waldo Emerson
+The creation of a thousand forests is in one acorn. | Ralph Waldo Emerson
+Always do what you are afraid to do. | Ralph Waldo Emerson
+Our life is frittered away by detail. Simplify, simplify. | Henry David Thoreau
+It is not enough to be busy. So are the ants. The question is: what are we busy about? | Henry David Thoreau
+Rather than love, than money, than fame, give me truth. | Henry David Thoreau
+The cost of a thing is the amount of life which is required to be exchanged for it. | Henry David Thoreau
+Not until we are lost do we begin to understand ourselves. | Henry David Thoreau
+Heaven is under our feet as well as over our heads. | Henry David Thoreau
+I went to the woods because I wished to live deliberately. | Henry David Thoreau
+If one advances confidently in the direction of his dreams, he will meet with a success unexpected in common hours. | Henry David Thoreau
+Courage is resistance to fear, mastery of fear, not absence of fear. | Mark Twain
+Always do right. This will gratify some people and astonish the rest. | Mark Twain
+If you tell the truth you don't have to remember anything. | Mark Twain
+Get your facts first, and then you can distort them as you please. | Mark Twain
+Habit is habit, and not to be flung out of the window, but coaxed downstairs a step at a time. | Mark Twain
+Wrinkles should merely indicate where smiles have been. | Mark Twain
+Let us endeavor so to live that when we come to die even the undertaker will be sorry. | Mark Twain
+Never put off till tomorrow what may be done day after tomorrow just as well. | Mark Twain
+Experience is the name everyone gives to their mistakes. | Oscar Wilde
+To live is the rarest thing in the world. Most people exist, that is all. | Oscar Wilde
+We are all in the gutter, but some of us are looking at the stars. | Oscar Wilde
+I can resist everything except temptation. | Oscar Wilde
+Always forgive your enemies; nothing annoys them so much. | Oscar Wilde
+The truth is rarely pure and never simple. | Oscar Wilde
+The two most powerful warriors are patience and time. | Leo Tolstoy
+Everyone thinks of changing the world, but no one thinks of changing himself. | Leo Tolstoy
+Even the darkest night will end and the sun will rise. | Victor Hugo
+He who opens a school door, closes a prison. | Victor Hugo
+Laughter is the sun that drives winter from the human face. | Victor Hugo
+The best is the enemy of the good. | Voltaire
+Let us cultivate our garden. | Voltaire
+The value of life lies not in the length of days, but in the use we make of them. | Michel de Montaigne
+My life has been full of terrible misfortunes, most of which never happened. | Michel de Montaigne
+We all have strength enough to endure the misfortunes of others. | François de La Rochefoucauld
+I have made this letter longer than usual, only because I have not had the time to make it shorter. | Blaise Pascal
+All of humanity's problems stem from man's inability to sit quietly in a room alone. | Blaise Pascal
+It is not enough to have a good mind; the main thing is to use it well. | René Descartes
+Knowledge is power. | Francis Bacon
+Reading maketh a full man; conference a ready man; and writing an exact man. | Francis Bacon
+If a man will begin with certainties, he shall end in doubts. | Francis Bacon
+If I have seen further, it is by standing on the shoulders of giants. | Isaac Newton
+Learning never exhausts the mind. | Leonardo da Vinci
+Iron rusts from disuse; water loses its purity from stagnation. | Leonardo da Vinci
+Genius is one percent inspiration and ninety-nine percent perspiration. | Thomas Edison
+There is no substitute for hard work. | Thomas Edison
 Nothing is particularly hard if you divide it into small jobs. | Henry Ford
 Do what you can, with what you have, where you are. | Theodore Roosevelt
-Fortune favours the bold. | Virgil
+Believe you can and you're halfway there. | Theodore Roosevelt
+Keep your eyes on the stars, and your feet on the ground. | Theodore Roosevelt
+It is hard to fail, but it is worse never to have tried to succeed. | Theodore Roosevelt
+Life is like riding a bicycle. To keep your balance, you must keep moving. | Albert Einstein
+Imagination is more important than knowledge. | Albert Einstein
+Try not to become a man of success, but rather try to become a man of value. | Albert Einstein
+The important thing is not to stop questioning. | Albert Einstein
+Great works are performed not by strength but by perseverance. | Samuel Johnson
+What is written without effort is in general read without pleasure. | Samuel Johnson
+To err is human, to forgive divine. | Alexander Pope
+A little learning is a dangerous thing. | Alexander Pope
+Hope springs eternal in the human breast. | Alexander Pope
+No man is an island. | John Donne
+The mind is its own place, and in itself can make a heaven of hell, a hell of heaven. | John Milton
+The child is father of the man. | William Wordsworth
+A thing of beauty is a joy for ever. | John Keats
+No one is useless in this world who lightens the burdens of another. | Charles Dickens
+Procrastination is the thief of time. | Edward Young
+There is no charm equal to tenderness of heart. | Jane Austen
+I declare after all there is no enjoyment like reading! | Jane Austen
+What do we live for, if it is not to make life less difficult for each other? | George Eliot
+To travel hopefully is a better thing than to arrive. | Robert Louis Stevenson
+Every noble work is at first impossible. | Thomas Carlyle
+Act as if what you do makes a difference. It does. | William James
+The greatest weapon against stress is our ability to choose one thought over another. | William James
+Honesty is the first chapter in the book of wisdom. | Thomas Jefferson
+Keep your face always toward the sunshine, and shadows will fall behind you. | Walt Whitman
+Lives of great men all remind us we can make our lives sublime. | Henry Wadsworth Longfellow
+Into each life some rain must fall. | Henry Wadsworth Longfellow
+Hope is the thing with feathers that perches in the soul. | Emily Dickinson
+Forever is composed of nows. | Emily Dickinson
+If you can keep your head when all about you are losing theirs... | Rudyard Kipling
+An adventure is only an inconvenience rightly considered. | G. K. Chesterton
+Success is to be measured not so much by the position one has reached as by the obstacles one has overcome. | Booker T. Washington
+I attribute my success to this: I never gave or took any excuse. | Florence Nightingale
+Nothing in life is to be feared, it is only to be understood. | Marie Curie
+Chance favours only the prepared mind. | Louis Pasteur
+A man who dares to waste one hour of time has not discovered the value of life. | Charles Darwin
+Victory belongs to the most persevering. | Napoleon Bonaparte
+Life can only be understood backwards; but it must be lived forwards. | Søren Kierkegaard
+All things excellent are as difficult as they are rare. | Baruch Spinoza
+Where one door shuts, another opens. | Miguel de Cervantes
+The pen is mightier than the sword. | Edward Bulwer-Lytton
+Our greatest glory is not in never falling, but in rising every time we fall. | Oliver Goldsmith
+Be kind, for everyone you meet is fighting a hard battle. | Ian Maclaren
+He who has a why to live can bear almost any how. | Friedrich Nietzsche
+
+# --- Proverbs ---
 Rome was not built in a day. | Proverb
+Actions speak louder than words. | Proverb
+Every cloud has a silver lining. | Proverb
+Where there's a will, there's a way. | Proverb
+The early bird catches the worm. | Proverb
+Practice makes perfect. | Proverb
+Don't count your chickens before they hatch. | Proverb
+A smooth sea never made a skilled sailor. | Proverb
+Many hands make light work. | Proverb
+Patience is a virtue. | Proverb
+Better late than never. | Proverb
+Measure twice, cut once. | Proverb
+Still waters run deep. | Proverb
+Necessity is the mother of invention. | Proverb
+Absence makes the heart grow fonder. | Proverb
+Home is where the heart is. | Proverb
+A friend in need is a friend indeed. | Proverb
+It's never too late to learn. | Proverb
+After rain comes sunshine. | Proverb
+Make hay while the sun shines. | Proverb
+There's no place like home. | Proverb
+Two heads are better than one. | Proverb
+Laughter is the best medicine. | Proverb
+Time and tide wait for no man. | Proverb
+Strike while the iron is hot. | Proverb
+An apple a day keeps the doctor away. | Proverb
+You can't have your cake and eat it too. | Proverb
+All good things come to those who wait. | Proverb
+When in Rome, do as the Romans do. | Proverb
+Hunger is the best sauce. | Proverb
+Fall seven times, stand up eight. | Japanese proverb
+Vision without action is a daydream. Action without vision is a nightmare. | Japanese proverb
+The bamboo that bends is stronger than the oak that resists. | Japanese proverb
+One kind word can warm three winter months. | Japanese proverb
+Even monkeys fall from trees. | Japanese proverb
+The best time to plant a tree was twenty years ago. The second best time is now. | Chinese proverb
+When the winds of change blow, some people build walls and others build windmills. | Chinese proverb
+He who asks a question is a fool for five minutes; he who does not ask remains a fool forever. | Chinese proverb
+Dig the well before you are thirsty. | Chinese proverb
+Do not be afraid of growing slowly, be afraid only of standing still. | Chinese proverb
+Teachers open the door, but you must enter by yourself. | Chinese proverb
+Tomorrow is often the busiest day of the week. | Spanish proverb
+If you want to go fast, go alone. If you want to go far, go together. | African proverb
+Knowledge is a treasure, but practice is the key to it. | Arabic proverb
+
+# --- Deutsch: Sprichwörter ---
 Gut Ding will Weile haben. | Sprichwort
 Übung macht den Meister. | Sprichwort
 Aller Anfang ist schwer. | Sprichwort
 Wer rastet, der rostet. | Sprichwort
 Morgenstund hat Gold im Mund. | Sprichwort
 Ende gut, alles gut. | Sprichwort
+Wer A sagt, muss auch B sagen. | Sprichwort
+Ohne Fleiß kein Preis. | Sprichwort
+Was du heute kannst besorgen, das verschiebe nicht auf morgen. | Sprichwort
+Steter Tropfen höhlt den Stein. | Sprichwort
+Rom wurde auch nicht an einem Tag erbaut. | Sprichwort
+Lügen haben kurze Beine. | Sprichwort
+Reden ist Silber, Schweigen ist Gold. | Sprichwort
+Wo ein Wille ist, ist auch ein Weg. | Sprichwort
+Der Apfel fällt nicht weit vom Stamm. | Sprichwort
+Kleider machen Leute. | Sprichwort
+Viele Köche verderben den Brei. | Sprichwort
+Geteilte Freude ist doppelte Freude, geteiltes Leid ist halbes Leid. | Sprichwort
+Auf Regen folgt Sonnenschein. | Sprichwort
+Man lernt nie aus. | Sprichwort
+Hunger ist der beste Koch. | Sprichwort
+Eile mit Weile. | Sprichwort
+In der Ruhe liegt die Kraft. | Sprichwort
+Wer zuletzt lacht, lacht am besten. | Sprichwort
+Was Hänschen nicht lernt, lernt Hans nimmermehr. | Sprichwort
+Besser spät als nie. | Sprichwort
+Der frühe Vogel fängt den Wurm. | Sprichwort
+Wer nicht wagt, der nicht gewinnt. | Sprichwort
+Alle guten Dinge sind drei. | Sprichwort
+Kommt Zeit, kommt Rat. | Sprichwort
+Einem geschenkten Gaul schaut man nicht ins Maul. | Sprichwort
+Wer anderen eine Grube gräbt, fällt selbst hinein. | Sprichwort
+Die Zeit heilt alle Wunden. | Sprichwort
+Ordnung ist das halbe Leben. | Sprichwort
+Vorfreude ist die schönste Freude. | Sprichwort
+Lachen ist die beste Medizin. | Sprichwort
+Wer suchet, der findet. | Sprichwort
+Hochmut kommt vor dem Fall. | Sprichwort
+Wie man sich bettet, so liegt man. | Sprichwort
+Stille Wasser sind tief. | Sprichwort
+Ein Unglück kommt selten allein. | Sprichwort
+Doppelt hält besser. | Sprichwort
+Kleinvieh macht auch Mist. | Sprichwort
+Aus Fehlern wird man klug. | Sprichwort
+Jeder ist seines Glückes Schmied. | Sprichwort
+Was lange währt, wird endlich gut. | Sprichwort
+Gesagt, getan. | Sprichwort
+Der Ton macht die Musik. | Sprichwort
+Not macht erfinderisch. | Sprichwort
+Andere Länder, andere Sitten. | Sprichwort
+Ein Bild sagt mehr als tausend Worte. | Sprichwort
+Keine Rose ohne Dornen. | Sprichwort
+Wer den Pfennig nicht ehrt, ist des Talers nicht wert. | Sprichwort
+Den Letzten beißen die Hunde. | Sprichwort
+Morgen, morgen, nur nicht heute, sagen alle faulen Leute. | Sprichwort
+Lieber den Spatz in der Hand als die Taube auf dem Dach. | Sprichwort
+Man soll den Tag nicht vor dem Abend loben. | Sprichwort
+Was ich nicht weiß, macht mich nicht heiß. | Sprichwort
+Neue Besen kehren gut. | Sprichwort
+Es ist noch kein Meister vom Himmel gefallen. | Sprichwort
+Der Weg ist das Ziel. | Sprichwort
+Probieren geht über Studieren. | Sprichwort
+Kleine Geschenke erhalten die Freundschaft. | Sprichwort
+Zeit ist Geld. | Sprichwort
+Glück und Glas, wie leicht bricht das. | Sprichwort
+Ein gutes Gewissen ist ein sanftes Ruhekissen. | Sprichwort
+Sich regen bringt Segen. | Sprichwort
+Vertrauen ist gut, Kontrolle ist besser. | Sprichwort
+Wie gewonnen, so zerronnen. | Sprichwort
+Übermut tut selten gut. | Sprichwort
+Bescheidenheit ist eine Zier, doch weiter kommt man ohne ihr. | Sprichwort
+
+# --- Deutsch: Dichter und Denker ---
+Es ist nicht genug zu wissen, man muss auch anwenden; es ist nicht genug zu wollen, man muss auch tun. | Johann Wolfgang von Goethe
+Auch aus Steinen, die einem in den Weg gelegt werden, kann man Schönes bauen. | Johann Wolfgang von Goethe
+Wer immer strebend sich bemüht, den können wir erlösen. | Johann Wolfgang von Goethe
+Willst du immer weiter schweifen? Sieh, das Gute liegt so nah. | Johann Wolfgang von Goethe
+Das Leben gehört dem Lebendigen an, und wer lebt, muss auf Wechsel gefasst sein. | Johann Wolfgang von Goethe
+Man erblickt nur, was man schon weiß und versteht. | Johann Wolfgang von Goethe
+Getretner Quark wird breit, nicht stark. | Johann Wolfgang von Goethe
+Grau, teurer Freund, ist alle Theorie, und grün des Lebens goldner Baum. | Johann Wolfgang von Goethe
+Edel sei der Mensch, hilfreich und gut! | Johann Wolfgang von Goethe
+Mit dem Wissen wächst der Zweifel. | Johann Wolfgang von Goethe
+Wer nicht neugierig ist, erfährt nichts. | Johann Wolfgang von Goethe
+Ein jeder kehre vor seiner Tür, und rein ist jedes Stadtquartier. | Johann Wolfgang von Goethe
+In der Beschränkung zeigt sich erst der Meister. | Johann Wolfgang von Goethe
+Das Was bedenke, mehr bedenke Wie. | Johann Wolfgang von Goethe
+Zwei Dinge sollen Kinder von ihren Eltern bekommen: Wurzeln und Flügel. | Johann Wolfgang von Goethe
+Der kluge Mann baut vor. | Friedrich Schiller
+Früh übt sich, was ein Meister werden will. | Friedrich Schiller
+Die Axt im Haus erspart den Zimmermann. | Friedrich Schiller
+Drum prüfe, wer sich ewig bindet, ob sich das Herz zum Herzen findet. | Friedrich Schiller
+Der Mensch ist nur da ganz Mensch, wo er spielt. | Friedrich Schiller
+Ernst ist das Leben, heiter ist die Kunst. | Friedrich Schiller
+Wer gar zu viel bedenkt, wird wenig leisten. | Friedrich Schiller
+Ich bin besser als mein Ruf. | Friedrich Schiller
+Kein Mensch muss müssen. | Gotthold Ephraim Lessing
+Wer über gewisse Dinge den Verstand nicht verliert, der hat keinen zu verlieren. | Gotthold Ephraim Lessing
+Habe Mut, dich deines eigenen Verstandes zu bedienen! | Immanuel Kant
+Ich weiß nicht, ob es besser wird, wenn es anders wird. Aber es muss anders werden, wenn es gut werden soll. | Georg Christoph Lichtenberg
+Man muss etwas Neues machen, um etwas Neues zu sehen. | Georg Christoph Lichtenberg
+Ein Buch ist ein Spiegel: wenn ein Affe hineinguckt, so kann freilich kein Apostel heraussehen. | Georg Christoph Lichtenberg
+Erstens kommt es anders, und zweitens als man denkt. | Wilhelm Busch
+Vater werden ist nicht schwer, Vater sein dagegen sehr. | Wilhelm Busch
+Musik wird oft nicht schön gefunden, weil sie stets mit Geräusch verbunden. | Wilhelm Busch
+Es ist ein Brauch von alters her: Wer Sorgen hat, hat auch Likör. | Wilhelm Busch
+Was mich nicht umbringt, macht mich stärker. | Friedrich Nietzsche
+Ohne Musik wäre das Leben ein Irrtum. | Friedrich Nietzsche
+Man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können. | Friedrich Nietzsche
+Werde, der du bist. | Friedrich Nietzsche
+Der Wechsel allein ist das Beständige. | Arthur Schopenhauer
+Das Schicksal mischt die Karten, und wir spielen. | Arthur Schopenhauer
+Gesundheit ist nicht alles, aber ohne Gesundheit ist alles nichts. | Arthur Schopenhauer
+Haben Sie Geduld gegen alles Ungelöste in Ihrem Herzen. | Rainer Maria Rilke
+Im Grunde sind es immer die Verbindungen mit Menschen, die dem Leben seinen Wert geben. | Wilhelm von Humboldt
+Wer nichts weiß, muss alles glauben. | Marie von Ebner-Eschenbach
+Man bleibt jung, solange man noch lernen, neue Gewohnheiten annehmen und Widerspruch ertragen kann. | Marie von Ebner-Eschenbach
+Lernen mit Kopf, Herz und Hand. | Johann Heinrich Pestalozzi
+Im Hause muss beginnen, was leuchten soll im Vaterland. | Jeremias Gotthelf
+Phantasie ist wichtiger als Wissen, denn Wissen ist begrenzt. | Albert Einstein
+Erst der Ernst macht den Mann, erst der Fleiß das Genie. | Theodor Fontane

@@ -2,7 +2,9 @@ name: Render dashboard
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    # Draw at :20 and :50 so a fresh image (and the next quote) is ready before
+    # the Kindle fetches at :00 and :30. GitHub often starts scheduled runs late.
+    - cron: "20,50 * * * *"
   workflow_dispatch:
   push:
     branches: [main]

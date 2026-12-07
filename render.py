@@ -8,6 +8,7 @@ import datetime as dt
 import json
 import math
 import os
+import random
 import sys
 import urllib.parse
 import urllib.request
@@ -163,6 +164,18 @@ def wrap(d, s, f, width):
     return lines
 
 
+def quote_for(now):
+    """Pick the quote for the half-hour slot the Kindle will show this image in.
+
+    The Kindle refreshes at :00 and :30; the image is drawn shortly before, so round to the
+    nearest half hour. The list is shuffled once (fixed seed) so authors and languages mix.
+    """
+    quotes = read_lines("quotes.txt") or ["Have a good day. | "]
+    random.Random(2026).shuffle(quotes)
+    minutes = int((now - dt.datetime(2000, 1, 1)).total_seconds() // 60) + 15
+    return quotes[(minutes // 30) % len(quotes)]
+
+
 def deg(v):
     return f"{round(v)}°"
 
@@ -250,14 +263,13 @@ def render(cfg, wx, now):
             fm = font(16)
             d.text((W - MARGIN - d.textlength(more, font=fm), 697), more, font=fm, fill=MID)
     else:
-        quotes = read_lines("quotes.txt") or ["Have a good day. | "]
-        q = quotes[now.timetuple().tm_yday % len(quotes)]
+        q = quote_for(now)
         text, _, author = (part.strip() for part in q.partition("|"))
         size = 24
         while True:
             f = font(size)
             lines = wrap(d, f"“{text}”", f, W - 2 * MARGIN)
-            if len(lines) * (size + 6) <= 72 or size <= 16:
+            if len(lines) * (size + 6) <= 72 or size <= 14:
                 break
             size -= 2
         y = 698
